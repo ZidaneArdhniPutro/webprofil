@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block title %}Beranda{% endblock %}
+{% block page_title %}HSI Boarding School{% endblock %}
+{% block subtitle %}Website Profil Santri{% endblock %}
+
+{% block content %}
+<body>
+  <header class="header">
+    <h1>Jadwal Harian Santri</h1>
+    <p>Pekan ini: Materi HTML & CSS</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h3><span class="highlight">Jadwal Kegiatan Belajar</span></h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Mulai</th>
+            <th>Selesai</th>
+            <th>Hari</th>
+            <th>Kegiatan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>08:00</td>
+            <td>10:15</td>
+            <td>Senin</td>
+            <td>Bahasa arab</td>
+          </tr>
+          <tr>
+            <td>10:15</td>
+            <td>11:45</td>
+            <td>Senin</td>
+            <td>ISTIRAHAT (Shalat zuhur)</td>
+          </tr>
+          <tr>
+            <td>12:00</td>
+            <td>1:00</td>
+            <td>Senin</td>
+            <td>makan</td>
+          </tr>
+          <tr>
+            <td>14:00</td>
+            <td>16:00</td>
+            <td>Selasa</td>
+            <td>Pelajaran Web Dasar (Teori CSS & Box Model)</td>
+          </tr>
+          <tr>
+            <td>16:00</td>
+            <td>16:45</td>
+            <td>Selasa</td>
+            <td>Olahraga (Lari)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+
+
+{% endblock %}
